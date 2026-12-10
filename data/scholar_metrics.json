@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09T02:59:02Z",
+  "updated_at": "2026-12-10T07:13:05Z",
   "user_id": "3pg8AjQAAAAJ",
-  "citations_total": 9860,
-  "citations_recent5y": 8909,
+  "citations_total": 9859,
+  "citations_recent5y": 8908,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -36,11 +36,11 @@
     },
     {
       "year": 2025,
-      "count": 1801
+      "count": 1803
     },
     {
       "year": 2026,
-      "count": 1799
+      "count": 1796
     }
   ],
   "papers": [
@@ -275,7 +275,7 @@
     {
       "title": "Ni-Rich Li [NixMnyCo1–x–y] O2 Single Crystals as Superior Fast Charge Cathodes for Lithium-Ion Batteries",
       "year": "2025",
-      "citations": 26,
+      "citations": 25,
       "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3pg8AjQAAAAJ&pagesize=100&citation_for_view=3pg8AjQAAAAJ:RHpTSmoSYBkC"
     },
     {

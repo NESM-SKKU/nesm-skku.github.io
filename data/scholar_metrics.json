@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T21:10:22Z",
+  "updated_at": "2026-12-27T21:39:14Z",
   "user_id": "3pg8AjQAAAAJ",
-  "citations_total": 9950,
-  "citations_recent5y": 8983,
+  "citations_total": 9951,
+  "citations_recent5y": 8984,
   "h_index": 36,
   "i10_index": 39,
   "citations_history": [
@@ -36,18 +36,18 @@
     },
     {
       "year": 2025,
-      "count": 1736
+      "count": 1737
     },
     {
       "year": 2026,
-      "count": 1925
+      "count": 1924
     }
   ],
   "papers": [
     {
       "title": "Capacity Fading of Ni-Rich Li[NixCoyMn1–x–y]O2 (0.6 ≤ x ≤ 0.95) Cathodes for High-Energy-Density Lithium-Ion Batteries: Bulk or Surface Degradation?",
       "year": "2018",
-      "citations": 1930,
+      "citations": 1931,
       "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3pg8AjQAAAAJ&pagesize=100&citation_for_view=3pg8AjQAAAAJ:4TOpqqG69KYC"
     },
     {
@@ -107,7 +107,7 @@
     {
       "title": "A highly stabilized Ni-rich NCA cathode for high-energy lithium-ion batteries",
       "year": "2020",
-      "citations": 300,
+      "citations": 301,
       "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3pg8AjQAAAAJ&pagesize=100&citation_for_view=3pg8AjQAAAAJ:d1gkVwhDpl0C"
     },
     {
@@ -275,7 +275,7 @@
     {
       "title": "Ni-Rich Li [NixMnyCo1–x–y] O2 Single Crystals as Superior Fast Charge Cathodes for Lithium-Ion Batteries",
       "year": "2025",
-      "citations": 26,
+      "citations": 25,
       "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3pg8AjQAAAAJ&pagesize=100&citation_for_view=3pg8AjQAAAAJ:RHpTSmoSYBkC"
     },
     {
